@@ -1,0 +1,35 @@
+[project]
+name = "abfallstatistiken-demo"
+version = "0.1.0"
+description = "Interactive dashboard for waste statistics analysis in Germany"
+requires-python = ">=3.10"
+dependencies = [
+    "streamlit>=1.30.0",
+    "geopandas>=0.14.0",
+    "matplotlib>=3.8.0",
+    "numpy>=1.26.0",
+    "pandas>=2.1.0",
+    "seaborn>=0.13.0",
+    "folium>=0.15.0",
+    "streamlit-folium>=0.15.0",
+    "gdown>=4.7.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4.0",
+    "black>=23.0.0",
+    "ruff>=0.1.0",
+]
+
+[tool.black]
+line-length = 100
+target-version = ["py310", "py311", "py312"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "N", "UP"]
+ignore = ["E501"]
